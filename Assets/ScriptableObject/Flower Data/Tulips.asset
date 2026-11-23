@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ccba240a21e4f448be28bb62e55a96a, type: 3}
   m_Name: Tulips
   m_EditorClassIdentifier: Assembly-CSharp::FlowerData
-  flowerID: tulips
+  flowerID: Tulips
   flowerName: Tulips
   flowerSprite: {fileID: 21300000, guid: e017ef684302d414fbe2543a8a81b108, type: 3}
   singleFlowerSprite: {fileID: 21300000, guid: 0c3e826adb0345e43b413eeb1225ebe9, type: 3}

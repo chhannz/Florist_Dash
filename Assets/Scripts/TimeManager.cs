@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class TimeManager : MonoBehaviour
@@ -12,12 +13,15 @@ public class TimeManager : MonoBehaviour
     [SerializeField] private int closeHour = 16;
 
     [SerializeField] private TextMeshProUGUI clockText;
+    [SerializeField] private Image clockImage;
+    [SerializeField] private Sprite[] clockSprites;
     [SerializeField] private GameObject dayEndPanel;
     [SerializeField] private TextMeshProUGUI statsText;
 
     private float timer = 0f;
     private int currentHour;
     private bool isDayEnded = false;
+    public bool isClosingTime = false;
 
     private void Awake()
     {
@@ -36,7 +40,7 @@ public class TimeManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (isDayEnded) return; 
+        if (isDayEnded || isClosingTime) return; 
         timer += Time.deltaTime;
 
         if (timer >= realSecondsPerHour)
@@ -44,22 +48,31 @@ public class TimeManager : MonoBehaviour
             timer = 0f;
             currentHour++;
             UpdateClockUI();
-            if (currentHour >= closeHour)
+            if (currentHour >= closeHour && !isClosingTime)
             {
-                EndDay();
+                isClosingTime = true;
+                OrderManager.Instance.isStoreOpen = false;
             }
         }
     }
 
     private void UpdateClockUI()
     {
-        if (clockText != null)
+        //if (clockText != null)
+        //{
+            //clockText.text = currentHour.ToString("00")+":00";
+        //}
+        if (clockImage != null && clockSprites.Length > 0)
         {
-            clockText.text = currentHour.ToString("00")+":00";
+            int index = currentHour - startHour;
+            if (index >= 0 && index < clockSprites.Length)
+            {
+                clockImage.sprite = clockSprites[index];
+            }
         }
     }
 
-    private void EndDay()
+    public void EndDay()
     {
         isDayEnded = true;
         OrderManager.Instance.isStoreOpen = false;

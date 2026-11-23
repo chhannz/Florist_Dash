@@ -17,6 +17,7 @@ public class OrderManager : MonoBehaviour
     [SerializeField] private Image customerImage;
     [SerializeField] private GameObject speechBubble;
     [SerializeField] private TextMeshProUGUI orderText;
+    [SerializeField] private TextMeshProUGUI nameText;
     
     [SerializeField] private Vector2 offScreenposition = new Vector2(1000f, 100f);
     [SerializeField] private Vector2 onScreenposition = new Vector2(0f, 100f);
@@ -48,8 +49,19 @@ public class OrderManager : MonoBehaviour
 
     void SpawnCustomer() //mengacak RESEP BUKET BUNGA
     {
-        if (!isStoreOpen || availableMenu.Count == 0 || customerDatabase.Count == 0) return;
+        //if (!isStoreOpen || availableMenu.Count == 0 || customerDatabase.Count == 0) return;
+        if (!isStoreOpen)
+        {
+            if (TimeManager.Instance != null && TimeManager.Instance.isClosingTime)
+            {
+                TimeManager.Instance.EndDay();
+            }
 
+            return;
+        }
+        
+        if (availableMenu.Count == 0 || customerDatabase.Count == 0) return;
+        
         int recipeAttempts = 0;
         do
         {
@@ -69,6 +81,7 @@ public class OrderManager : MonoBehaviour
         lastCustomer = currentCustomer;
 
         customerImage.sprite = currentCustomer.NormalSprite;
+        if (nameText != null) nameText.text = currentCustomer.CustomerName;
         speechBubble.SetActive(false);
         
         customerRect.anchoredPosition = offScreenposition;
@@ -129,9 +142,19 @@ public class OrderManager : MonoBehaviour
             
             onCorrectAccepted?.Invoke();
             yield return new WaitForSeconds(2.5f);
+            speechBubble.SetActive(false);
             yield return StartCoroutine(MoveCustomer(offScreenLeftPosition, false));
             currentOrder = null;
-            Invoke(nameof(SpawnCustomer), Random.Range(2f, 5f));
+
+            if (!isStoreOpen && TimeManager.Instance.isClosingTime)
+            {
+                TimeManager.Instance.EndDay();
+            }
+            else
+            {
+                Invoke(nameof(SpawnCustomer), Random.Range(2f, 5f));
+            }
+            
             
         } else {
             orderText.text = ParseDialogue(currentCustomer.wrongDialogue, currentOrder);

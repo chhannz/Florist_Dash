@@ -5,26 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9a130aca-31b7-46fe-8123-6507e55d92f7" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Calysta Happy.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Calysta Happy.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Calysta Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Calysta Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Calysta Sad.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Calysta Sad.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Eugene Happy.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Eugene Happy.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Eugene Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Eugene Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Eugene Sad.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Eugene Sad.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Jason Happy.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Jason Happy.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Jason Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Jason Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Jason Sad.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Jason Sad.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Nicole Happy.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Nicole Happy.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Nicole Normal.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Nicole Normal.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Nicole Sad.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Art/Florist Dash/Chars 1/Nicole Sad.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Florist_Dash2/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Florist_Dash2/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Calysta.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Calysta.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Eugene.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Eugene.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Jason.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Jason.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Nicole.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ScriptableObject/CustomerData/Nicole.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ScriptableObject/Flower Data/Tulips.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ScriptableObject/Flower Data/Tulips.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/OrderManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/OrderManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectVersion.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectVersion.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TimeManager.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,26 +27,26 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/TimeManager.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="3LlU0OFOxjaf5i7Fttkt4Z6xAlm" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "mekanik",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;mekanik&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="/Applications/Unity/Hub/Editor/6000.3.1f1/Unity.app/Contents/MacOS/Unity" />
@@ -109,6 +94,7 @@
       <option name="presentableId" value="Default" />
       <updated>1794027923913</updated>
       <workItem from="1794027925948" duration="4653000" />
+      <workItem from="1794620189271" duration="6849000" />
     </task>
     <servers />
   </component>
