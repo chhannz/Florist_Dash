@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 54326b9802138854a80782650e1243c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2194027060386335742
+    second: concept & Penjelasan_0
+  - first:
+      213: -6299730411979570994
+    second: concept & Penjelasan_1
+  - first:
+      213: 9213890242902235171
+    second: concept & Penjelasan_2
+  - first:
+      213: -7675786271009427731
+    second: concept & Penjelasan_3
+  - first:
+      213: 348501566298483610
+    second: concept & Penjelasan_4
+  - first:
+      213: 2912378031190598865
+    second: concept & Penjelasan_5
+  - first:
+      213: 4070528852997207056
+    second: concept & Penjelasan_6
+  - first:
+      213: -36012214715401067
+    second: concept & Penjelasan_7
+  - first:
+      213: -4188500752724254872
+    second: concept & Penjelasan_8
+  - first:
+      213: 2668839172981099905
+    second: concept & Penjelasan_9
+  - first:
+      213: 124967363841002223
+    second: concept & Penjelasan_10
+  - first:
+      213: -5529045469106079567
+    second: concept & Penjelasan_11
+  - first:
+      213: -5015730978968598008
+    second: concept & Penjelasan_12
+  - first:
+      213: -1277917325504255080
+    second: concept & Penjelasan_13
+  - first:
+      213: -7115255578564914334
+    second: concept & Penjelasan_14
+  - first:
+      213: -5591883077451165635
+    second: concept & Penjelasan_15
+  - first:
+      213: 8708059518215765461
+    second: concept & Penjelasan_16
+  - first:
+      213: 224387136861761640
+    second: concept & Penjelasan_17
+  - first:
+      213: 4371420960406634042
+    second: concept & Penjelasan_18
+  - first:
+      213: 3397785195126505364
+    second: concept & Penjelasan_19
+  - first:
+      213: 6952657903227376681
+    second: concept & Penjelasan_20
+  - first:
+      213: 5731152242420222237
+    second: concept & Penjelasan_21
+  - first:
+      213: 2360331637874172733
+    second: concept & Penjelasan_22
+  - first:
+      213: -401722278847417208
+    second: concept & Penjelasan_23
+  - first:
+      213: 3948612704434762881
+    second: concept & Penjelasan_24
+  - first:
+      213: -3451806210527684595
+    second: concept & Penjelasan_25
+  - first:
+      213: -1258830170544312054
+    second: concept & Penjelasan_26
+  - first:
+      213: -3229136759818625098
+    second: concept & Penjelasan_27
+  - first:
+      213: 2648803667406753474
+    second: concept & Penjelasan_28
+  - first:
+      213: -8795158436047121682
+    second: concept & Penjelasan_29
+  - first:
+      213: -7322074887092489510
+    second: concept & Penjelasan_30
+  - first:
+      213: -2182613181712860942
+    second: concept & Penjelasan_31
+  - first:
+      213: 1418048326702812077
+    second: concept & Penjelasan_32
+  - first:
+      213: -6468301767697411356
+    second: concept & Penjelasan_33
+  - first:
+      213: -9107758308243617536
+    second: concept & Penjelasan_34
+  - first:
+      213: 8121585588469463399
+    second: concept & Penjelasan_35
+  - first:
+      213: 5371415874014374033
+    second: concept & Penjelasan_36
+  - first:
+      213: -9200254913958841647
+    second: concept & Penjelasan_37
+  - first:
+      213: -5666160857555964072
+    second: concept & Penjelasan_38
+  - first:
+      213: 1279605724589291110
+    second: concept & Penjelasan_39
+  - first:
+      213: -61172471501266321
+    second: concept & Penjelasan_40
+  - first:
+      213: 6815428590604146078
+    second: concept & Penjelasan_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: concept & Penjelasan_0
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 374
+        width: 2172
+        height: 1930
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb0ce9acffb27e10800000000000000
+      internalID: 2194027060386335742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_1
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 1596
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec08b35519cd298a0800000000000000
+      internalID: -6299730411979570994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_2
+      rect:
+        serializedVersion: 2
+        x: 3490
+        y: 1618
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32810afcb505edf70800000000000000
+      internalID: 9213890242902235171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_3
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 1598
+        width: 20
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deea9a8fd012a7590800000000000000
+      internalID: -7675786271009427731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_4
+      rect:
+        serializedVersion: 2
+        x: 3616
+        y: 1626
+        width: 56
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b63eef35026d400800000000000000
+      internalID: 348501566298483610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_5
+      rect:
+        serializedVersion: 2
+        x: 3712
+        y: 1600
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d464c09368da6820800000000000000
+      internalID: 2912378031190598865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_6
+      rect:
+        serializedVersion: 2
+        x: 3490
+        y: 1598
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01470eadc6c6d7830800000000000000
+      internalID: 4070528852997207056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_7
+      rect:
+        serializedVersion: 2
+        x: 3418
+        y: 1464
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c305ed41f008ff0800000000000000
+      internalID: -36012214715401067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_8
+      rect:
+        serializedVersion: 2
+        x: 3506
+        y: 1486
+        width: 46
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f1a6cc1c47fd5c0800000000000000
+      internalID: -4188500752724254872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_9
+      rect:
+        serializedVersion: 2
+        x: 3570
+        y: 1450
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d8f24761f990520800000000000000
+      internalID: 2668839172981099905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_10
+      rect:
+        serializedVersion: 2
+        x: 3646
+        y: 1448
+        width: 50
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea8242c729fbb100800000000000000
+      internalID: 124967363841002223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_11
+      rect:
+        serializedVersion: 2
+        x: 3714
+        y: 1472
+        width: 12
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8f2f2a072e443b0800000000000000
+      internalID: -5529045469106079567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_12
+      rect:
+        serializedVersion: 2
+        x: 3734
+        y: 1470
+        width: 38
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a87a5cf3b846ab0800000000000000
+      internalID: -5015730978968598008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_13
+      rect:
+        serializedVersion: 2
+        x: 3774
+        y: 1468
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b600196fce34ee0800000000000000
+      internalID: -1277917325504255080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_14
+      rect:
+        serializedVersion: 2
+        x: 3806
+        y: 1454
+        width: 46
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2639581efb8814d90800000000000000
+      internalID: -7115255578564914334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_15
+      rect:
+        serializedVersion: 2
+        x: 3846
+        y: 1472
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d305107d7f3a562b0800000000000000
+      internalID: -5591883077451165635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_16
+      rect:
+        serializedVersion: 2
+        x: 3898
+        y: 1464
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddb53a9efd39d870800000000000000
+      internalID: 8708059518215765461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_17
+      rect:
+        serializedVersion: 2
+        x: 3942
+        y: 1472
+        width: 38
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860ffc089ee2d1300800000000000000
+      internalID: 224387136861761640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_18
+      rect:
+        serializedVersion: 2
+        x: 3982
+        y: 1458
+        width: 178
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3efbb4e3386aac30800000000000000
+      internalID: 4371420960406634042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_19
+      rect:
+        serializedVersion: 2
+        x: 4192
+        y: 1478
+        width: 112
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fb89af1ab572f20800000000000000
+      internalID: 3397785195126505364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_20
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 1470
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9241ea6b68dcc7060800000000000000
+      internalID: 6952657903227376681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_21
+      rect:
+        serializedVersion: 2
+        x: 3574
+        y: 1364
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19042b7994298f40800000000000000
+      internalID: 5731152242420222237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_22
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 1370
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d332b9b7e1591c020800000000000000
+      internalID: 2360331637874172733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_23
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 1378
+        width: 38
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88470fe37bbcc6af0800000000000000
+      internalID: -401722278847417208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_24
+      rect:
+        serializedVersion: 2
+        x: 3764
+        y: 1380
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184bd63855a4cc630800000000000000
+      internalID: 3948612704434762881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_25
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 1382
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08920c3a88b810d0800000000000000
+      internalID: -3451806210527684595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_26
+      rect:
+        serializedVersion: 2
+        x: 3888
+        y: 1398
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01792421acb78ee0800000000000000
+      internalID: -1258830170544312054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_27
+      rect:
+        serializedVersion: 2
+        x: 3932
+        y: 1394
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfdad3c93dcf23d0800000000000000
+      internalID: -3229136759818625098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_28
+      rect:
+        serializedVersion: 2
+        x: 3966
+        y: 1384
+        width: 32
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce088bc6e072c420800000000000000
+      internalID: 2648803667406753474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_29
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 1280
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2912c400251f580800000000000000
+      internalID: -8795158436047121682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_30
+      rect:
+        serializedVersion: 2
+        x: 3524
+        y: 1294
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad23b082fa3c26a90800000000000000
+      internalID: -7322074887092489510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_31
+      rect:
+        serializedVersion: 2
+        x: 3562
+        y: 1282
+        width: 78
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f87bed00ecc5b1e0800000000000000
+      internalID: -2182613181712860942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_32
+      rect:
+        serializedVersion: 2
+        x: 3630
+        y: 1282
+        width: 76
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab4573a07beda310800000000000000
+      internalID: 1418048326702812077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_33
+      rect:
+        serializedVersion: 2
+        x: 3712
+        y: 1256
+        width: 60
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e25d5410d9fb36a0800000000000000
+      internalID: -6468301767697411356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_34
+      rect:
+        serializedVersion: 2
+        x: 3774
+        y: 1294
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009c609d21eba9180800000000000000
+      internalID: -9107758308243617536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_35
+      rect:
+        serializedVersion: 2
+        x: 3816
+        y: 1292
+        width: 84
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76977ad001ba5b070800000000000000
+      internalID: 8121585588469463399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_36
+      rect:
+        serializedVersion: 2
+        x: 3892
+        y: 1244
+        width: 74
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1986587474a1b8a40800000000000000
+      internalID: 5371415874014374033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_37
+      rect:
+        serializedVersion: 2
+        x: 3976
+        y: 1284
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2f07a96e0225080800000000000000
+      internalID: -9200254913958841647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_38
+      rect:
+        serializedVersion: 2
+        x: 4028
+        y: 1296
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f672d78b0cd51b0800000000000000
+      internalID: -5666160857555964072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_39
+      rect:
+        serializedVersion: 2
+        x: 4060
+        y: 1294
+        width: 40
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66673ba70a212c110800000000000000
+      internalID: 1279605724589291110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_40
+      rect:
+        serializedVersion: 2
+        x: 4164
+        y: 1306
+        width: 154
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62622616fba62ff0800000000000000
+      internalID: -61172471501266321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: concept & Penjelasan_41
+      rect:
+        serializedVersion: 2
+        x: 4342
+        y: 1312
+        width: 122
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9550078134459e50800000000000000
+      internalID: 6815428590604146078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      concept & Penjelasan_0: 2194027060386335742
+      concept & Penjelasan_1: -6299730411979570994
+      concept & Penjelasan_10: 124967363841002223
+      concept & Penjelasan_11: -5529045469106079567
+      concept & Penjelasan_12: -5015730978968598008
+      concept & Penjelasan_13: -1277917325504255080
+      concept & Penjelasan_14: -7115255578564914334
+      concept & Penjelasan_15: -5591883077451165635
+      concept & Penjelasan_16: 8708059518215765461
+      concept & Penjelasan_17: 224387136861761640
+      concept & Penjelasan_18: 4371420960406634042
+      concept & Penjelasan_19: 3397785195126505364
+      concept & Penjelasan_2: 9213890242902235171
+      concept & Penjelasan_20: 6952657903227376681
+      concept & Penjelasan_21: 5731152242420222237
+      concept & Penjelasan_22: 2360331637874172733
+      concept & Penjelasan_23: -401722278847417208
+      concept & Penjelasan_24: 3948612704434762881
+      concept & Penjelasan_25: -3451806210527684595
+      concept & Penjelasan_26: -1258830170544312054
+      concept & Penjelasan_27: -3229136759818625098
+      concept & Penjelasan_28: 2648803667406753474
+      concept & Penjelasan_29: -8795158436047121682
+      concept & Penjelasan_3: -7675786271009427731
+      concept & Penjelasan_30: -7322074887092489510
+      concept & Penjelasan_31: -2182613181712860942
+      concept & Penjelasan_32: 1418048326702812077
+      concept & Penjelasan_33: -6468301767697411356
+      concept & Penjelasan_34: -9107758308243617536
+      concept & Penjelasan_35: 8121585588469463399
+      concept & Penjelasan_36: 5371415874014374033
+      concept & Penjelasan_37: -9200254913958841647
+      concept & Penjelasan_38: -5666160857555964072
+      concept & Penjelasan_39: 1279605724589291110
+      concept & Penjelasan_4: 348501566298483610
+      concept & Penjelasan_40: -61172471501266321
+      concept & Penjelasan_41: 6815428590604146078
+      concept & Penjelasan_5: 2912378031190598865
+      concept & Penjelasan_6: 4070528852997207056
+      concept & Penjelasan_7: -36012214715401067
+      concept & Penjelasan_8: -4188500752724254872
+      concept & Penjelasan_9: 2668839172981099905
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
