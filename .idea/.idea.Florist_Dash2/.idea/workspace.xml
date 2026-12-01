@@ -7,7 +7,6 @@
     <list default="true" id="9a130aca-31b7-46fe-8123-6507e55d92f7" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Florist_Dash2/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Florist_Dash2/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ScriptableObject/Flower Data/Tulips.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ScriptableObject/Flower Data/Tulips.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/OrderManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/OrderManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TimeManager.cs" afterDir="false" />
     </list>
@@ -95,6 +94,7 @@
       <updated>1794027923913</updated>
       <workItem from="1794027925948" duration="4653000" />
       <workItem from="1794620189271" duration="6849000" />
+      <workItem from="1795838490125" duration="5779000" />
     </task>
     <servers />
   </component>

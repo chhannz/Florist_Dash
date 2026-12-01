@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using TMPro; //Text Mesh Pro 
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 
 public class OrderManager : MonoBehaviour
 {
@@ -189,8 +190,15 @@ public class OrderManager : MonoBehaviour
     private string ParseDialogue(string template, BouquetRecipeData recipe)
     {
         string parsed = template;
-        parsed = parsed.Replace("[Flowername]", recipe.flowerName);
-        parsed = parsed.Replace("[Papercolor]", recipe.paperColor);
+        string paper = recipe.RequiredPaper != null ? recipe.RequiredPaper.PaperID : "";
+        string flower = "";
+        if (recipe.RequiredFlowers != null && recipe.RequiredFlowers.Count > 0)
+        {
+            var uniqueFlowers = recipe.RequiredFlowers.Select(f => f.FlowerName).Distinct();
+            flower = string.Join(" and", uniqueFlowers);
+        } 
+        parsed = parsed.Replace("[Flowername]", flower);
+        parsed = parsed.Replace("[Papercolor]", paper);
         return parsed;
     }
 }
