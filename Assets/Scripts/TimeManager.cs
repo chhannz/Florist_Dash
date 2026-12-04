@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class TimeManager : MonoBehaviour
 {
@@ -98,5 +99,16 @@ public class TimeManager : MonoBehaviour
         {
             clockImage.sprite = closedClockSprite;
         }
+    }
+    
+    public void ContinueGame()
+    {
+        // Sementara restart scene yang aktif dulu
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+
+        // Nanti kalau sudah ada level selanjutnya, cukup hapus baris di atas 
+        // dan aktifkan salah satu baris di bawah ini:
+        // SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        // SceneManager.LoadScene("NamaSceneLevel2");
     }
 }
