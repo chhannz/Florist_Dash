@@ -84,8 +84,9 @@ public class TimeManager : MonoBehaviour
         }
         int totalBenar = OrderManager.Instance.correctOrdersCount;
         int totalUang = MoneyManager.Instance.GetCurrentMoney();
-        statsText.text = "Good job!\n" + "Total Correct Orders: " + totalBenar + "\n" 
-            + "Total Money Earned: " + totalUang;
+        statsText.text = "Orders Completed : " + totalBenar + "\n" 
+            + "Petals Earned : " + totalUang + "\n" 
+            + "Score : ";
         dayEndPanel.SetActive(true);
     }
 
